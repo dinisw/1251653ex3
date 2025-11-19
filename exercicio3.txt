@@ -7,7 +7,7 @@ ler(n1)
 Escrever ("Insira o segundo número")
 ler(n2)
 
-total = n1+n2
+total = n1-n2
 
 Escrever (total)
 
